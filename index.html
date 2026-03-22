@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Holerite Digital 2026</title>
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <div class="formulario">
+      <h2>Holerite Digital 2026</h2>
+
+      <label for="salarioBruto">Salário Bruto (R$)</label>
+      <input
+        type="number"
+        id="salarioBruto"
+        placeholder="Ex: 6500"
+        min="0"
+        step="0.01"
+      />
+
+      <label for="inss">Desconto INSS (Tabela 2026)</label>
+      <input type="text" id="inss" disabled placeholder="R$ 0,00" />
+
+      <label for="irrf">Imposto de Renda (Isenção até 5k)</label>
+      <input type="text" id="irrf" disabled placeholder="R$ 0,00" />
+
+      <div id="feedbackIsencao" class="feedback-isencao hidden">
+          Você está isento de Imposto de Renda em 2026!
+      </div>
+
+      <button onclick="calcular()">Calcular Agora</button>
+      <button class="clear" onclick="limpar()">Limpar Tudo</button>
+
+      <div id="resultado" class="hidden">
+        <p>Salário Líquido Final:</p>
+        <strong id="liquido"></strong>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
