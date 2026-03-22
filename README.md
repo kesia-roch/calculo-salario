@@ -1,13 +1,8 @@
-# 💰 Holerite Digital 2026
+# Holerite Digital 2026
 
 Simulador de Folha de Pagamento desenvolvido com **HTML5, CSS3 e JavaScript Vanilla**, calculando automaticamente os descontos de **INSS** e **IRRF** com base nas regras vigentes em 2026.
 
 Curso Gestão da Tecnologia da Informação - Fatec Itu
-
-
-## 🚀 Demonstração online
-
-Acesse: **[kesia-roch.github.io/calculo-salario](https://kesia-roch.github.io/calculo-salario)**
 
 
 ## 📋 Funcionalidades
@@ -25,6 +20,10 @@ Acesse: **[kesia-roch.github.io/calculo-salario](https://kesia-roch.github.io/ca
 - **HTML5** – Estrutura semântica
 - **CSS3** – Flexbox, paleta azul, design responsivo
 - **JavaScript Vanilla** – Lógica de cálculo progressivo
+
+## Demonstração Online 
+
+Acesse: **[kesia-roch.github.io/calculo-salario](https://kesia-roch.github.io/calculo-salario)**
 
 
 ## 📄 Licença
